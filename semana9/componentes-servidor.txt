@@ -1,0 +1,5 @@
+Sistema operativo: Es la base del servidor porque administra los recursos del hardware y permite ejecutar programas como Node.js y la aplicación.
+Node.js: Es el entorno de ejecución que permite correr JavaScript en el lado del servidor para crear aplicaciones y APIs.
+Aplicación server.js: Contiene la lógica del servicio, define las rutas y decide qué respuesta enviar a cada solicitud.
+Puerto: Es el canal de comunicación por donde el servidor recibe peticiones; en este caso se usa el puerto 3000.
+Logs: Son registros de eventos y errores que ayudan a monitorear el funcionamiento del servidor y detectar problemas.
